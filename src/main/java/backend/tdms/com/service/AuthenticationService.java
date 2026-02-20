@@ -58,7 +58,7 @@ public class AuthenticationService {
 
     private static final String CHARACTERS = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
     private static final int PASSWORD_LENGTH = 12;
-    private static final String DEFAULT_ADMIN_EMAIL = "admin@example.com";
+    private static final String DEFAULT_ADMIN_EMAIL = "admin@test.com";
 
     public AuthenticationResponse register(RegisterRequest request) {
         if (userRepository.findByEmail(request.getEmail()).isPresent()) {
